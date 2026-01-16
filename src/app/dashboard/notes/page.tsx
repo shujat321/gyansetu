@@ -1,4 +1,5 @@
 import { FlashcardGenerator } from '@/components/dashboard/flashcard-generator';
+import { SampleNotes } from '@/components/dashboard/sample-notes';
 
 export default function NotesPage() {
   return (
@@ -9,10 +10,11 @@ export default function NotesPage() {
         </h1>
         <p className="mt-1 text-muted-foreground">
           Upload your lecture slides (PPTs) to generate notes and flashcards
-          automatically.
+          automatically. You can also review sample notes for first-year courses.
         </p>
       </div>
       <FlashcardGenerator />
+      <SampleNotes />
     </div>
   );
 }
